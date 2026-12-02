@@ -1,0 +1,18 @@
+cff-version: 1.2.0
+message: "If you use paperget in research workflows, please cite it as below."
+type: software
+title: "paperget: Three-Stage Academic PDF Funnel, Physical-NIC Isolation & Zero-Trust Validation"
+version: 1.0.0
+date-released: 2026-12-02
+authors:
+  - name: GISWLH
+repository-code: "https://github.com/GISWLH/paperget"
+license: MIT
+abstract: "Agent skill and companion utilities for large-scale DOI-to-PDF literature acquisition: local/sibling reuse, OpenAlex/Unpaywall pre-triage, physical-NIC proxy bypass (IP_BOUND_IF + 127.0.0.1 forwarder), publisher pacing & cooldown rules, 5-layer PDF validation, and FileLock atomic ledger synchronization."
+keywords:
+  - agent skill
+  - literature mining
+  - academic pdf
+  - doi
+  - open access
+  - reproducibility
