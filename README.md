@@ -8,7 +8,7 @@
 ![Python](https://img.shields.io/badge/python-3.10%2B-142723)
 ![License](https://img.shields.io/badge/license-MIT-84cc16)
 [![Agent Skill](https://img.shields.io/badge/agent%20skill-Claude%20Code%20%7C%20Codex-0284c7)](SKILL.md)
-[![Suite](https://img.shields.io/badge/suite-paperget%20%C2%B7%20litmine%20%C2%B7%20cacherun%20%C2%B7%20plotback-10b981)](#科研文献挖掘全家桶)
+[![Suite](https://img.shields.io/badge/suite-paperget%20%C2%B7%20litmine%20%C2%B7%20plotback-10b981)](#科研文献挖掘全家桶)
 
 **简体中文** · [English](README.en.md)
 
@@ -187,8 +187,7 @@ atomic_write_csv(Path("Result/doi_list.csv"), ["doi", "pdf_status"], rows)
 | 模块仓库 | 核心职责 | 入口 |
 | :--- | :--- | :--- |
 | **`paperget`** *(本仓库)* | DOI 总表三段式漏斗、物理网卡直连隔离、出版社节奏、5 重 PDF 校验 | [GISWLH/paperget](https://github.com/GISWLH/paperget) |
-| **`litmine`** | 3 层统一总表、0-Token 预筛、离线 OCR 双步筛选、Plotback 闭环与终审 | [GISWLH/litmine](https://github.com/GISWLH/litmine) |
-| **`cacherun`** | 常驻父会话共享前缀（~93.7% 缓存命中，~$0.007/篇）、分级限轮次与配额退避 | [GISWLH/cacherun](https://github.com/GISWLH/cacherun) |
+| **`litmine`** | 3 层统一总表、0-Token 预筛与离线 OCR、~93.7% 缓存子 Agent 派发与配额护栏、Plotback 闭环与终审 | [GISWLH/litmine](https://github.com/GISWLH/litmine) |
 | **`plotback`** | 论文曲线高保真数字化、精细图例遮罩、遮挡留空与像素级对比证据 | [GISWLH/plotback](https://github.com/GISWLH/plotback) |
 
 ---

@@ -8,7 +8,7 @@
 ![Python](https://img.shields.io/badge/python-3.10%2B-142723)
 ![License](https://img.shields.io/badge/license-MIT-84cc16)
 [![Agent Skill](https://img.shields.io/badge/agent%20skill-Claude%20Code%20%7C%20Codex-0284c7)](SKILL.md)
-[![Suite](https://img.shields.io/badge/suite-paperget%20%C2%B7%20litmine%20%C2%B7%20cacherun%20%C2%B7%20plotback-10b981)](#the-litmine-4-repo-stack)
+[![Suite](https://img.shields.io/badge/suite-paperget%20%C2%B7%20litmine%20%C2%B7%20plotback-10b981)](#the-litmine-3-repo-stack)
 
 [简体中文](README.md) · **English**
 
@@ -172,13 +172,12 @@ Invoke `$paperget` directly from Claude Code, Codex, or OpenCode:
 
 ---
 
-## The LitMine 4-Repo Stack
+## The LitMine 3-Repo Stack
 
 | Repo | Responsibility | Link |
 | :--- | :--- | :--- |
 | **`paperget`** *(this repo)* | 3-stage DOI funnel, physical-NIC proxy bypass, publisher pacing, 5-layer PDF gate | [GISWLH/paperget](https://github.com/GISWLH/paperget) |
-| **`litmine`** | 3-layer master ledger, 0-token prefilter, offline OCR screening, Plotback loop & QC | [GISWLH/litmine](https://github.com/GISWLH/litmine) |
-| **`cacherun`** | Resident-parent prefix caching (~93.7% hit, ~$0.007/paper), tiered caps & quota backoff | [GISWLH/cacherun](https://github.com/GISWLH/cacherun) |
+| **`litmine`** | 3-layer ledger, offline OCR screening, ~93.7%-cached sub-agent dispatch & quota guard, Plotback loop & QC | [GISWLH/litmine](https://github.com/GISWLH/litmine) |
 | **`plotback`** | Legend-aware scientific curve digitization with occluded spans kept empty | [GISWLH/plotback](https://github.com/GISWLH/plotback) |
 
 ---
