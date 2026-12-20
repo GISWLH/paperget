@@ -14,6 +14,14 @@
 
 [Quick Start](#quick-start) · [3-Stage Funnel](#three-stage-batch-funnel) · [Module Guide](#module-by-module-usage) · [Case Studies](#case-studies--tutorials) · [Agent Setup](#use-as-an-ai-agent-skill) · [Compliance](#compliance--safety)
 
+<table>
+  <tr>
+    <td align="center" width="200"><img src="assets/brand/logo-compact.png" width="44" height="44" alt=""><br><b>paperget</b><br><sub>Fetch and verify PDFs</sub></td>
+    <td align="center" width="200"><a href="https://github.com/GISWLH/litmine"><img src="https://raw.githubusercontent.com/GISWLH/litmine/main/assets/brand/logo-compact.png" width="44" height="44" alt=""><br><b>litmine</b></a><br><sub>Extract data from papers</sub></td>
+    <td align="center" width="200"><a href="https://github.com/GISWLH/plotback"><img src="https://raw.githubusercontent.com/GISWLH/plotback/main/assets/brand/logo-compact.png" width="44" height="44" alt=""><br><b>plotback</b></a><br><sub>Digitize curves</sub></td>
+  </tr>
+</table>
+
 </div>
 
 ---

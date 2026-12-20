@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="0 0 32 32" shape-rendering="crispEdges" role="img">
+  <title>paperget</title>
+  <path fill="#fff" d="M3 0h26v1h2v2h1v26h-1v2h-2v1H3v-1H1v-2H0V3h1V1h2z"/>
+  <path fill="#142723" d="M3 3h7v3H6v4H3zM29 3h-7v3h4v4h3zM3 29h7v-3H6v-4H3zM29 29h-7v-3h4v-4h3z"/>
+  <path fill="#84cc16" d="M8 7h16v2h-2v1H10V9H8z"/>
+  <path fill="#0284c7" d="M11 10h10v2h-2v1h-6v-1h-2z"/>
+  <path fill="#f97316" d="M13 13h6v2h-2v2h-2v-2h-2z"/>
+  <path fill="#10b981" d="M10 18h12v8H10z"/>
+  <path fill="#fff" d="M12 21h2v1h1v1h1v-2h2v-2h2v3h-2v2h-2v1h-2v-2h-2z"/>
+</svg>

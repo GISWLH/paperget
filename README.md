@@ -14,6 +14,14 @@
 
 [快速开始](#快速开始) · [三段式漏斗](#三段式批量漏斗) · [模块用法详解](#模块用法详解) · [实战教学案例](#实战教学案例) · [Agent 技能接入](#在-ai-agent-中使用) · [边界与合规](#安全与合规边界)
 
+<table>
+  <tr>
+    <td align="center" width="200"><img src="assets/brand/logo-compact.png" width="44" height="44" alt=""><br><b>paperget</b><br><sub>获取并校验 PDF</sub></td>
+    <td align="center" width="200"><a href="https://github.com/GISWLH/litmine"><img src="https://raw.githubusercontent.com/GISWLH/litmine/main/assets/brand/logo-compact.png" width="44" height="44" alt=""><br><b>litmine</b></a><br><sub>从论文提取数据</sub></td>
+    <td align="center" width="200"><a href="https://github.com/GISWLH/plotback"><img src="https://raw.githubusercontent.com/GISWLH/plotback/main/assets/brand/logo-compact.png" width="44" height="44" alt=""><br><b>plotback</b></a><br><sub>从曲线还原数据</sub></td>
+  </tr>
+</table>
+
 </div>
 
 ---
